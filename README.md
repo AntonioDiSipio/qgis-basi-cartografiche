@@ -45,4 +45,14 @@ L'importazione si effettua direttamente tramite il pannello **Browser** (Navigat
 
 ## 📄 Note e Licenze
 
+I file di configurazione di questo repository sono distribuiti con licenza **MIT** — vedi il file [`LICENSE`](LICENSE) per i dettagli.
+
 I dati richiamati dai servizi rimangono di proprietà dei rispettivi enti erogatori e sono distribuiti secondo le rispettive licenze d'uso (IODL, Creative Commons, direttiva INSPIRE).
+
+---
+
+## ⚠️ Disclaimer
+
+I file di configurazione e i collegamenti ai servizi esterni sono forniti **"così come sono" (*as is*)**, senza alcuna garanzia di disponibilità, continuità, esattezza o aggiornamento degli endpoint remoti.
+
+L'autore e i contributori non assumono alcuna responsabilità per eventuali interruzioni, modifiche dei servizi da parte degli enti erogatori o danni diretti o indiretti derivanti dall'utilizzo delle configurazioni. Per usi ufficiali, legali o amministrativi verificare sempre i dati direttamente presso gli enti competenti.
